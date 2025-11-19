@@ -1,0 +1,9 @@
+django
+PyPDF2
+python-docx   
+matplotlib   
+spacy 
+nltk    
+tabulate       
+wordcloud 
+bs4
